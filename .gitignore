@@ -1,0 +1,18 @@
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
+project/node_modules/
+project/backend/node_modules/
+
+# Local env files
+.env
+.env.local
+project/backend/.env
+
+# Editor files
+.vscode/
+.idea/
+.DS_Store
